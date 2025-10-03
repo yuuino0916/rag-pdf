@@ -1,0 +1,15 @@
+# Python
+.venv
+__pycache__
+*.pyc
+
+# Node
+web/node_modules
+web/.vite
+
+# Others
+data/raw/*
+data/chroma/*
+.env
+.DS_Store
+
